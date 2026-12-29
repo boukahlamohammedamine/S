@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ceramic_primary">#FF0F3D6E</color>
+    <color name="ceramic_background">#FFF2F6FB</color>
+    <color name="ceramic_dark_background">#FF081421</color>
+    <color name="ceramic_gold">#FFD62839</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

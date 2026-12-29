@@ -1,0 +1,6 @@
+{
+  "name": "2027",
+  "description": "رفيقك اليومي لعام 2027 مستوحى من كتاب ابق قويًا: 365 نصيحة وتأملًا وهدفًا يوميًا مع إشعارات ومنبهات صوتية مخصصة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

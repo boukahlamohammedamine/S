@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">2027</string>
+    <string name="app_subtitle">ابق قويًا • 365 يومًا في السنة</string>
+    <string name="year_2027">2027</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">اليوم</string>
+    <string name="nav_calendar">التقويم</string>
+    <string name="nav_saved">المفضلة</string>
+    <string name="nav_settings">التنبيهات</string>
+
+    <!-- Today screen -->
+    <string name="day_counter_format">اليوم %1$d من 365</string>
+    <string name="section_quote">إلهام اليوم</string>
+    <string name="section_tip">نصيحة اليوم</string>
+    <string name="section_goal">هدف اليوم</string>
+    <string name="goal_mark_done">إنجاز الهدف</string>
+    <string name="goal_completed">أحسنت! تم إنجاز هدف اليوم</string>
+    <string name="action_favorite">حفظ في المفضلة</string>
+    <string name="action_unfavorite">إزالة من المفضلة</string>
+    <string name="action_share">مشاركة الإلهام</string>
+    <string name="action_journal">تدوين تأمل اليوم</string>
+    <string name="action_journal_edit">تعديل تأمل اليوم</string>
+    <string name="action_prev_day">اليوم السابق</string>
+    <string name="action_next_day">اليوم التالي</string>
+    <string name="action_go_today">العودة لليوم</string>
+    <string name="journal_preview_title">تأملاتي لهذا اليوم</string>
+    <string name="share_chooser_title">مشاركة عبر</string>
+    <string name="share_footer">من تطبيق 2027 — ابق قويًا</string>
+    <string name="hero_morning_greeting">ابدأ يومك بقوة وسكينة</string>
+    <string name="hero_swallows_desc">تصميم سماوي هادئ مع طيور محّلقة</string>
+
+    <!-- Detail sheet -->
+    <string name="journal_label">مذكرتي لهذا اليوم</string>
+    <string name="journal_placeholder">اكتب مشاعرك، فكرة أعجبتك، أو كيف طبّقت هدف اليوم…</string>
+    <string name="journal_save">حفظ المذكرة</string>
+    <string name="journal_saved">تم حفظ مذكرتك بنجاح</string>
+    <string name="action_close">إغلاق</string>
+
+    <!-- Calendar screen -->
+    <string name="calendar_title">تقويم 2027</string>
+    <string name="calendar_subtitle">استكشف جميع أيام السنة الـ 365</string>
+    <string name="search_placeholder">ابحث في الاقتباسات أو النصائح أو الأهداف…</string>
+    <string name="search_clear">مسح البحث</string>
+    <string name="category_all">الكل</string>
+    <string name="search_results_count">تم العثور على %1$d يوم</string>
+    <string name="search_empty_title">لا توجد نتائج مطابقة</string>
+    <string name="search_empty_body">جرّب كلمة أخرى أو اختر تصنيفًا مختلفًا.</string>
+    <string name="legend_completed">منجز</string>
+    <string name="legend_bookmarked">مفضل</string>
+    <string name="legend_journal">مذكرة</string>
+    <string name="legend_today">اليوم</string>
+
+    <!-- Saved & Journal screen -->
+    <string name="saved_title">رحلتي في 2027</string>
+    <string name="progress_completed_label">الأهداف المنجزة</string>
+    <string name="progress_streak_label">أيام متتالية</string>
+    <string name="progress_favorites_label">المفضلة</string>
+    <string name="progress_notes_label">المذكرات</string>
+    <string name="progress_percent_format">%1$d%% من السنة</string>
+    <string name="tab_favorites">المفضلة</string>
+    <string name="tab_journal">مذكراتي</string>
+    <string name="empty_favorites_title">لا توجد أيام في المفضلة بعد</string>
+    <string name="empty_favorites_body">اضغط على أيقونة القلب في أي يوم لتحتفظ بالنصائح والأهداف الأقرب إلى قلبك.</string>
+    <string name="empty_journal_title">دفتر مذكراتك ينتظرك</string>
+    <string name="empty_journal_body">دوّن تأملاتك اليومية وخطواتك الصغيرة لتعود إليها في نهاية عام 2027.</string>
+
+    <!-- Settings & Notifications screen -->
+    <string name="settings_title">التنبيهات والمظهر</string>
+    <string name="settings_subtitle">اضبط موعد رسالتك اليومية ونغمتها المفضلة</string>
+    <string name="reminder_enable_title">التنبيه اليومي</string>
+    <string name="reminder_enable_desc">إشعار يومي بنصيحة وهدف اليوم مع نغمة هادئة</string>
+    <string name="reminder_time_title">وقت التنبيه</string>
+    <string name="reminder_time_hint">اضغط لاختيار الساعة والدقيقة</string>
+    <string name="time_picker_title">اختر وقت التنبيه اليومي</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_cancel">إلغاء</string>
+
+    <string name="chime_section_title">نغمة الإشعار</string>
+    <string name="chime_dawn_name">فجر هادئ</string>
+    <string name="chime_dawn_desc">رنين صباحي دافئ يبدأ يومك بلطف</string>
+    <string name="chime_swallow_name">تحليق الصباح</string>
+    <string name="chime_swallow_desc">نغمة مشرقة متصاعدة تمنحك الحماس</string>
+    <string name="chime_serenity_name">سكينة</string>
+    <string name="chime_serenity_desc">وتريات هادئة متزنة للطمأنينة والتركيز</string>
+    <string name="chime_preview">تجربة النغمة</string>
+    <string name="chime_stop">إيقاف</string>
+
+    <string name="test_notification_button">إرسال إشعار تجريبي الآن</string>
+    <string name="test_notification_sent">تم إرسال الإشعار التجريبي بالنغمة المختارة</string>
+
+    <string name="perm_notification_title">إذن الإشعارات مطلوب</string>
+    <string name="perm_notification_desc">اسمح للتطبيق بإرسال إشعارات نصيحة وهدف اليوم في موعدها المحدد.</string>
+    <string name="perm_notification_button">تفعيل الإشعارات</string>
+    <string name="perm_exact_title">التوقيت الدقيق للتنبيهات</string>
+    <string name="perm_exact_desc">مفعل الآن: ستصلك الإشعارات في الدقيقة المحددة.</string>
+    <string name="perm_exact_missing_desc">يمكن تفعيل إذن المنبه الدقيق لوصول التنبيه في الدقيقة المحددة، أو سيعمل التطبيق بالتوقيت التقريبي تلقائيًا.</string>
+    <string name="perm_exact_button">فتح إعدادات الدقة</string>
+
+    <string name="theme_section_title">مظهر التطبيق</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+
+    <string name="about_title">عن التطبيق</string>
+    <string name="about_body">تطبيق 2027 مستوحى من كتاب «ابق قويًا — 365 يومًا في السنة»، ليرافقك كل صباح بنصيحة ملهمة وهدف عملي وتنبيه لطيف طوال أيام السنة دون الحاجة للاتصال بالإنترنت.</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_dawn_name">تذكير 2027 — فجر هادئ</string>
+    <string name="channel_dawn_desc">إشعار النصيحة والهدف اليومي بنغمة فجر هادئ</string>
+    <string name="channel_swallow_name">تذكير 2027 — تحليق الصباح</string>
+    <string name="channel_swallow_desc">إشعار النصيحة والهدف اليومي بنغمة تحليق الصباح</string>
+    <string name="channel_serenity_name">تذكير 2027 — سكينة</string>
+    <string name="channel_serenity_desc">إشعار النصيحة والهدف اليومي بنغمة سكينة</string>
+    <string name="notification_title_format">2027 • %1$s</string>
+    <string name="notification_goal_prefix">هدف اليوم: %1$s</string>
+    <string name="notification_action_open">عرض اليوم</string>
+</resources>
